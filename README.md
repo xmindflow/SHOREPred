@@ -1,8 +1,6 @@
 # Spatial Masked-Set Learning for Sparse Multi-Shell Diffusion MRI Signal Synthesis
 
-<!-- arXiv preprint submitted; once the ID is assigned, restore the badge below.
-[![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX)
--->
+[![arXiv](https://img.shields.io/badge/arXiv-2608.06958-b31b1b.svg)](https://arxiv.org/abs/2608.06958)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 This repository contains the official implementation of **spatial masked-set SHORE prediction**. Our paper, *"Spatial Masked-Set Learning for Sparse Multi-Shell Diffusion MRI Signal Synthesis,"* addresses the long acquisition times of dense multi-shell diffusion MRI by recovering a continuous q-space representation from a small, arbitrary subset of measured gradients.
@@ -156,9 +154,11 @@ This repository ships the final model only. The ablation variants above are repo
 
 ### 📦 Installation
 
-To create the environment and install all dependencies, run:
+Clone the repository, then create the environment and install all dependencies:
 
 ```bash
+git clone https://github.com/xmindflow/SHOREPred.git
+cd SHOREPred
 ./env_creation.sh
 ```
 
