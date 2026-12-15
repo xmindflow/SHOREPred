@@ -73,7 +73,7 @@ Experiments use the **HCP100** subset of the [Human Connectome Project](https://
 | **Resource** | **Download** |
 |---|---|
 | Pre-trained weights | [[Download Weights](https://myfiles.uni-regensburg.de/filr/public-link/file-download/0447879f9fda0a6b019fdb3dd3af0003/159380/-971553823776298334/best_checkpoint_epoch_25_MSE_0.003667.pth)] |
-| Preprocessed HCP100 (compact format) | [[Download Dataset](https://e.pcloud.link/publink/show?code=kZGsRy7Z3WI0ax9hN5FeyfiURCj8hX8la1aV)] |
+| Preprocessed HCP100 (compact format) | [[Download Dataset](https://myfiles.uni-regensburg.de/filr/public-link/file-preview/0447879fa273312101a27a1d9a0a739c/164920/6897978771414468253)] |
 
 The released checkpoint is the model reported in the paper: 229,651 trainable parameters, selected at 250,000 steps by subject-macro validation signal MSE (0.003667). It is a full training checkpoint, so it also carries the optimizer and scheduler state and can be used to resume training via `--load_checkpoint_path`. Its configuration is checked in at [`configs/pretrained_experiment.json`](configs/pretrained_experiment.json) — the `experiment.json` of the original run, with machine-specific paths blanked — so the weights can be evaluated without training anything first. See [Evaluation](#-evaluation).
 
